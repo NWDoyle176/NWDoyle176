@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm NWDoyle176 🌿
 
-<!--
-**NWDoyle176/NWDoyle176** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product engineer. Make it work, make it right, make it fast.
 
-Here are some ideas to get you started:
+Hi everyone! Building useful little tools • Python & Flask • language learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** `Python & pandas` · `PHP` · `C & Linux` · `Swift & iOS` · `Python` · `Kotlin`
+
+**Who am I:** Product engineer · C.
+
+**Away from the keyboard:** Loves board games and pixel art. Always up for a good book recommendation.
+
+Always happy to talk shop.
